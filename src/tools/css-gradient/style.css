@@ -1,0 +1,130 @@
+.cg-layout {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    gap: var(--space-lg);
+}
+
+.cg-controls {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+}
+
+.cg-right {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+}
+
+.cg-preview {
+    width: 100%;
+    min-height: 300px;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--border);
+}
+
+.cg-slider {
+    width: 100%;
+    height: 6px;
+    appearance: none;
+    -webkit-appearance: none;
+    background: var(--border);
+    border-radius: 3px;
+    outline: none;
+    cursor: pointer;
+}
+
+.cg-slider::-webkit-slider-thumb {
+    appearance: none;
+    -webkit-appearance: none;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: var(--accent);
+    cursor: pointer;
+    border: 2px solid #fff;
+    box-shadow: var(--shadow-sm);
+}
+
+.cg-stop {
+    display: flex;
+    align-items: center;
+    gap: var(--space-xs);
+    margin-top: var(--space-xs);
+}
+
+.cg-color {
+    width: 36px;
+    height: 36px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 2px;
+    cursor: pointer;
+    background: var(--bg-card);
+}
+
+.cg-pos-pct {
+    font-size: var(--font-sm);
+    color: var(--text-tertiary);
+}
+
+.cg-stop-del {
+    background: none;
+    border: none;
+    color: var(--text-tertiary);
+    cursor: pointer;
+    padding: 4px;
+    border-radius: 4px;
+    font-size: 0.8rem;
+}
+
+.cg-stop-del:hover {
+    background: var(--danger);
+    color: #fff;
+}
+
+.cg-presets {
+    margin-top: var(--space-md);
+}
+
+.cg-preset-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: var(--space-xs);
+}
+
+.cg-preset-swatch {
+    width: 32px;
+    height: 32px;
+    border-radius: 6px;
+    cursor: pointer;
+    border: 2px solid transparent;
+    transition: all var(--transition-fast);
+}
+
+.cg-preset-swatch:hover {
+    border-color: var(--accent);
+    transform: scale(1.15);
+}
+
+.cg-code-box {
+    padding: var(--space-md);
+    background: var(--bg-primary);
+    border-radius: var(--radius-md);
+}
+
+.cg-code {
+    display: block;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.8rem;
+    color: var(--text-primary);
+    word-break: break-all;
+    margin-top: var(--space-xs);
+}
+
+@media (max-width: 768px) {
+    .cg-layout {
+        grid-template-columns: 1fr;
+    }
+}

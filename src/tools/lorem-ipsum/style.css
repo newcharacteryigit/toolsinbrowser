@@ -1,0 +1,10 @@
+.li-output-wrap {
+    margin-top: var(--space-md);
+}
+
+.li-output {
+    resize: vertical;
+    font-family: var(--font-family);
+    font-size: var(--font-sm);
+    line-height: 1.7;
+}

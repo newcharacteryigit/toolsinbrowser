@@ -1,0 +1,91 @@
+.jwt-layout { max-width: 900px; }
+
+.jwt-token-input {
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.85rem;
+    resize: vertical;
+    word-break: break-all;
+}
+
+.jwt-error {
+    padding: var(--space-sm) var(--space-md);
+    background: #F8D7DA;
+    color: #721C24;
+    border-radius: var(--radius-sm);
+    font-size: var(--font-sm);
+    margin-bottom: var(--space-md);
+}
+
+[data-theme="dark"] .jwt-error { background: #3a1a1a; color: #eb5757; }
+
+.jwt-expiry-bar {
+    padding: var(--space-sm) var(--space-md);
+    border-radius: var(--radius-sm);
+    font-size: var(--font-sm);
+    font-weight: 500;
+    margin-bottom: var(--space-md);
+}
+
+.jwt-expiry-valid { background: #D4EDDA; color: #155724; }
+.jwt-expiry-expired { background: #FFF3CD; color: #856404; }
+
+[data-theme="dark"] .jwt-expiry-valid { background: #1a3a25; color: #6fcf97; }
+[data-theme="dark"] .jwt-expiry-expired { background: #3a2a00; color: #f2c94c; }
+
+.jwt-parts {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+}
+
+.jwt-part {
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    overflow: hidden;
+}
+
+.jwt-part-label {
+    padding: var(--space-xs) var(--space-md);
+    font-size: var(--font-sm);
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+}
+
+.jwt-label-header { background: #E8F4FD; color: #1a6fa6; }
+.jwt-label-payload { background: #FEF9E7; color: #a66a1a; }
+.jwt-label-sig { background: #EBF5EB; color: #1a6a1a; }
+
+[data-theme="dark"] .jwt-label-header { background: #1a2a3a; color: #5aafff; }
+[data-theme="dark"] .jwt-label-payload { background: #3a2a1a; color: #f2c94c; }
+[data-theme="dark"] .jwt-label-sig { background: #1a3a1a; color: #6fcf97; }
+
+.jwt-pre {
+    margin: 0;
+    padding: var(--space-md);
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.85rem;
+    line-height: 1.6;
+    color: var(--text-primary);
+    background: var(--bg-card);
+    white-space: pre-wrap;
+    word-break: break-word;
+}
+
+.jwt-sig-note {
+    padding: var(--space-xs) var(--space-md);
+    font-size: 0.75rem;
+    color: var(--text-tertiary);
+    background: var(--bg-card);
+    font-style: italic;
+}
+
+.jwt-sig-value {
+    display: block;
+    padding: var(--space-sm) var(--space-md);
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+    background: var(--bg-primary);
+    word-break: break-all;
+}

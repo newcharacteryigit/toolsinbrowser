@@ -1,0 +1,113 @@
+/* ========================================
+   Color Picker Styles
+   ======================================== */
+
+.color-picker-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-xl);
+}
+
+.color-swatch-large {
+    width: 100%;
+    aspect-ratio: 1;
+    max-width: 220px;
+    border-radius: var(--radius-lg);
+    border: 2px solid var(--border);
+    cursor: pointer;
+    transition: transform var(--transition-fast);
+    box-shadow: var(--shadow-sm);
+}
+
+.color-swatch-large:hover {
+    transform: scale(1.02);
+}
+
+.color-native-input {
+    position: absolute;
+    opacity: 0;
+    width: 0;
+    height: 0;
+    pointer-events: none;
+}
+
+.color-value-row {
+    display: flex;
+    align-items: center;
+    gap: var(--space-sm);
+    padding: var(--space-sm) 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.color-value-row:last-child {
+    border-bottom: none;
+}
+
+.color-value-label {
+    font-size: var(--font-sm);
+    font-weight: 600;
+    color: var(--text-secondary);
+    min-width: 40px;
+}
+
+.color-value-code {
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: var(--font-sm);
+    background: var(--bg-primary);
+    padding: 4px 10px;
+    border-radius: var(--radius-sm);
+    flex: 1;
+}
+
+.btn-sm {
+    padding: 4px 12px;
+    font-size: 0.75rem;
+}
+
+.color-recent-section {
+    margin-top: var(--space-xl);
+}
+
+.color-recent-title {
+    font-size: var(--font-sm);
+    font-weight: 600;
+    color: var(--text-secondary);
+    margin-bottom: var(--space-sm);
+}
+
+.color-recent-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-sm);
+}
+
+.color-recent-swatch {
+    width: 32px;
+    height: 32px;
+    border-radius: var(--radius-sm);
+    border: 2px solid var(--border);
+    cursor: pointer;
+    transition: all var(--transition-fast);
+    padding: 0;
+}
+
+.color-recent-swatch:hover {
+    transform: scale(1.15);
+    box-shadow: var(--shadow-md);
+}
+
+.color-recent-empty {
+    color: var(--text-tertiary);
+    font-size: var(--font-sm);
+}
+
+@media (max-width: 768px) {
+    .color-picker-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .color-swatch-large {
+        max-width: 160px;
+        margin: 0 auto;
+    }
+}

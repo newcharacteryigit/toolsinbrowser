@@ -1,0 +1,170 @@
+.ce-section {
+    margin-bottom: var(--space-lg);
+}
+
+.ce-section-title {
+    font-size: var(--font-base);
+    font-weight: 600;
+    color: var(--text-primary);
+    margin-bottom: var(--space-md);
+}
+
+.ce-divider {
+    border-top: 1px solid var(--border);
+    margin: var(--space-lg) 0;
+}
+
+.ce-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-lg);
+}
+
+.ce-preview-wrap {
+    position: relative;
+}
+
+.ce-preview {
+    background: repeating-conic-gradient(#e8e8e8 0% 25%, #ffffff 0% 50%) 50% / 20px 20px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    padding: var(--space-sm);
+}
+
+.ce-preview-eyedropper {
+    position: relative;
+}
+
+.ce-preview img {
+    max-width: 100%;
+    max-height: 400px;
+    object-fit: contain;
+    user-select: none;
+    -webkit-user-drag: none;
+}
+
+/* Crosshair */
+.ce-crosshair {
+    display: none;
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    border: 2px solid #fff;
+    border-radius: 50%;
+    box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.3), inset 0 0 0 1px rgba(0, 0, 0, 0.3);
+    pointer-events: none;
+    transform: translate(-50%, -50%);
+    z-index: 10;
+}
+
+/* Floating magnifier tooltip */
+.ce-magnifier {
+    display: none;
+    position: absolute;
+    align-items: center;
+    gap: var(--space-xs);
+    padding: 4px 8px;
+    background: rgba(0, 0, 0, 0.8);
+    border-radius: 6px;
+    pointer-events: none;
+    z-index: 20;
+    white-space: nowrap;
+}
+
+.ce-mag-color {
+    width: 16px;
+    height: 16px;
+    border-radius: 3px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    flex-shrink: 0;
+}
+
+.ce-mag-label {
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.7rem;
+    color: #fff;
+}
+
+/* Picked colors area */
+.ce-picked-area {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-sm);
+}
+
+.ce-picked-placeholder {
+    color: var(--text-tertiary);
+    font-size: var(--font-sm);
+    text-align: center;
+    padding: var(--space-xl);
+    border: 1px dashed var(--border);
+    border-radius: var(--radius-md);
+}
+
+/* Palette */
+.ce-palette {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-sm);
+    max-height: 500px;
+    overflow-y: auto;
+}
+
+.ce-color-card {
+    display: flex;
+    gap: var(--space-md);
+    padding: var(--space-sm);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    background: var(--bg-card);
+}
+
+.ce-color-swatch {
+    width: 60px;
+    min-height: 60px;
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--border);
+    flex-shrink: 0;
+}
+
+.ce-color-info {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    flex: 1;
+    min-width: 0;
+}
+
+.ce-color-row {
+    display: flex;
+    align-items: center;
+    gap: var(--space-xs);
+}
+
+.ce-color-row code {
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.75rem;
+    background: var(--bg-primary);
+    padding: 2px 6px;
+    border-radius: 4px;
+    flex: 1;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.ce-color-row .btn-sm {
+    padding: 2px 8px;
+    font-size: 0.7rem;
+    flex-shrink: 0;
+}
+
+@media (max-width: 768px) {
+    .ce-layout {
+        grid-template-columns: 1fr;
+    }
+}

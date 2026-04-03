@@ -1,0 +1,92 @@
+.pm-file-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-xs);
+    margin-bottom: var(--space-md);
+}
+
+.pm-item {
+    display: flex;
+    align-items: center;
+    gap: var(--space-sm);
+    padding: var(--space-sm) var(--space-md);
+    background: var(--bg-primary);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    cursor: grab;
+    user-select: none;
+    transition: all var(--transition-fast);
+}
+
+.pm-item:hover {
+    border-color: var(--border-hover);
+    box-shadow: var(--shadow-sm);
+}
+
+.pm-item.pm-dragging {
+    opacity: 0.4;
+}
+
+.pm-item.pm-drag-over {
+    border-color: var(--accent);
+    background: rgba(0, 113, 227, 0.04);
+}
+
+.pm-grip {
+    color: var(--text-tertiary);
+}
+
+.pm-name {
+    flex: 1;
+    font-size: var(--font-sm);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.pm-size {
+    font-size: 0.75rem;
+    color: var(--text-tertiary);
+    flex-shrink: 0;
+}
+
+.pm-delete {
+    background: none;
+    border: none;
+    color: var(--text-tertiary);
+    cursor: pointer;
+    padding: 4px 8px;
+    border-radius: 4px;
+    transition: all var(--transition-fast);
+}
+
+.pm-delete:hover {
+    background: var(--danger);
+    color: #fff;
+}
+
+.pm-add {
+    margin-bottom: var(--space-lg);
+}
+
+.pm-status {
+    padding: var(--space-sm) var(--space-md);
+    border-radius: var(--radius-sm);
+    font-size: var(--font-sm);
+    margin-bottom: var(--space-md);
+}
+
+.pm-status-loading {
+    background: #FFF3CD;
+    color: #856404;
+}
+
+.pm-status-done {
+    background: #D4EDDA;
+    color: #155724;
+}
+
+.pm-status-error {
+    background: #F8D7DA;
+    color: #721C24;
+}

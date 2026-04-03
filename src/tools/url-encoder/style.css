@@ -1,0 +1,67 @@
+.ue-layout {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    gap: var(--space-md);
+    min-height: 400px;
+}
+
+.ue-pane {
+    display: flex;
+    flex-direction: column;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    overflow: hidden;
+}
+
+.ue-pane-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: var(--space-sm) var(--space-md);
+    background: var(--bg-primary);
+    border-bottom: 1px solid var(--border);
+    font-size: var(--font-sm);
+    font-weight: 600;
+    color: var(--text-secondary);
+}
+
+.ue-editor {
+    flex: 1;
+    padding: var(--space-md);
+    border: none;
+    resize: none;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.85rem;
+    line-height: 1.6;
+    color: var(--text-primary);
+    background: var(--bg-card);
+    outline: none;
+}
+
+.ue-output { background: var(--bg-primary); }
+
+.ue-actions-col {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: var(--space-sm);
+    min-width: 160px;
+}
+
+.ue-status {
+    margin-top: var(--space-md);
+    padding: var(--space-sm) var(--space-md);
+    border-radius: var(--radius-sm);
+    font-size: var(--font-sm);
+}
+
+.ue-status-ok { background: #D4EDDA; color: #155724; }
+.ue-status-error { background: #F8D7DA; color: #721C24; }
+
+[data-theme="dark"] .ue-status-ok { background: #1a3a25; color: #6fcf97; }
+[data-theme="dark"] .ue-status-error { background: #3a1a1a; color: #eb5757; }
+
+@media (max-width: 768px) {
+    .ue-layout { grid-template-columns: 1fr; min-height: auto; }
+    .ue-actions-col { flex-direction: row; justify-content: center; min-width: unset; }
+}

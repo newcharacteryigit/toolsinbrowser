@@ -1,0 +1,75 @@
+.pc-options {
+    margin-bottom: var(--space-lg);
+}
+
+.pc-desc {
+    font-size: var(--font-sm);
+    color: var(--text-secondary);
+    line-height: 1.6;
+    margin-bottom: var(--space-md);
+}
+
+.pc-status {
+    padding: var(--space-sm) var(--space-md);
+    border-radius: var(--radius-sm);
+    font-size: var(--font-sm);
+    margin-bottom: var(--space-md);
+}
+
+.pc-status-loading {
+    background: #FFF3CD;
+    color: #856404;
+}
+
+.pc-status-done {
+    background: #D4EDDA;
+    color: #155724;
+}
+
+.pc-status-error {
+    background: #F8D7DA;
+    color: #721C24;
+}
+
+.pc-comparison {
+    display: flex;
+    align-items: center;
+    gap: var(--space-md);
+    padding: var(--space-md);
+    background: var(--bg-primary);
+    border-radius: var(--radius-md);
+    flex-wrap: wrap;
+}
+
+.pc-compare-item {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.pc-compare-label {
+    font-size: 0.7rem;
+    color: var(--text-tertiary);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    font-weight: 500;
+}
+
+.pc-compare-value {
+    font-size: var(--font-lg);
+    font-weight: 700;
+    color: var(--text-primary);
+}
+
+.pc-compare-highlight {
+    color: var(--accent);
+}
+
+.pc-compare-savings {
+    color: var(--success);
+}
+
+.pc-compare-arrow {
+    font-size: 1.2rem;
+    color: var(--text-tertiary);
+}

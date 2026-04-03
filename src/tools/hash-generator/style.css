@@ -1,0 +1,80 @@
+.hash-tabs {
+    display: flex;
+    gap: var(--space-xs);
+    margin-bottom: var(--space-lg);
+    border-bottom: 1px solid var(--border);
+    padding-bottom: var(--space-sm);
+}
+
+.hash-tab {
+    padding: var(--space-sm) var(--space-md);
+    border: none;
+    background: none;
+    color: var(--text-secondary);
+    font-size: var(--font-sm);
+    font-weight: 500;
+    cursor: pointer;
+    border-radius: var(--radius-sm);
+    transition: background var(--transition-fast), color var(--transition-fast);
+}
+
+.hash-tab:hover { background: var(--bg-primary); color: var(--text-primary); }
+.hash-tab-active { background: var(--accent) !important; color: #fff !important; }
+
+.hash-textarea {
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    resize: vertical;
+    min-height: 120px;
+}
+
+.hash-results {
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    overflow: hidden;
+}
+
+.hash-result-row {
+    display: grid;
+    grid-template-columns: 80px 1fr auto;
+    align-items: center;
+    gap: var(--space-md);
+    padding: var(--space-sm) var(--space-md);
+    border-bottom: 1px solid var(--border);
+}
+
+.hash-result-row:last-child { border-bottom: none; }
+.hash-result-row:nth-child(odd) { background: var(--bg-primary); }
+
+.hash-result-label {
+    font-size: var(--font-sm);
+    font-weight: 600;
+    color: var(--text-secondary);
+    white-space: nowrap;
+}
+
+.hash-result-code {
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.78rem;
+    color: var(--text-primary);
+    word-break: break-all;
+    overflow-wrap: anywhere;
+}
+
+.hash-file-info {
+    padding: var(--space-sm) var(--space-md);
+    background: var(--bg-primary);
+    border-radius: var(--radius-sm);
+    font-size: var(--font-sm);
+    color: var(--text-secondary);
+    margin-bottom: var(--space-sm);
+    border: 1px solid var(--border);
+}
+
+@media (max-width: 600px) {
+    .hash-result-row {
+        grid-template-columns: 65px 1fr;
+        grid-template-rows: auto auto;
+        row-gap: var(--space-xs);
+    }
+    .hash-result-row .btn { grid-column: 2; justify-self: start; }
+}

@@ -1,0 +1,98 @@
+.diff-inputs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-md);
+}
+
+.diff-input-pane {
+    display: flex;
+    flex-direction: column;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    overflow: hidden;
+}
+
+.diff-pane-header {
+    padding: var(--space-sm) var(--space-md);
+    background: var(--bg-primary);
+    border-bottom: 1px solid var(--border);
+    font-size: var(--font-sm);
+    font-weight: 600;
+    color: var(--text-secondary);
+}
+
+.diff-textarea {
+    flex: 1;
+    padding: var(--space-md);
+    border: none;
+    resize: vertical;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.85rem;
+    line-height: 1.6;
+    color: var(--text-primary);
+    outline: none;
+    background: var(--bg-card);
+    min-height: 150px;
+}
+
+.diff-output {
+    margin-top: var(--space-md);
+}
+
+.diff-summary {
+    display: flex;
+    gap: var(--space-sm);
+    margin-bottom: var(--space-md);
+}
+
+.diff-badge {
+    padding: 2px 10px;
+    border-radius: 100px;
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+.diff-badge-added {
+    background: #D4EDDA;
+    color: #155724;
+}
+
+.diff-badge-removed {
+    background: #F8D7DA;
+    color: #721C24;
+}
+
+.diff-result {
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.85rem;
+}
+
+.diff-line {
+    padding: 2px var(--space-md);
+    white-space: pre-wrap;
+    word-break: break-all;
+}
+
+.diff-added {
+    background: #e6ffec;
+    color: #1a7f37;
+}
+
+.diff-removed {
+    background: #ffebe9;
+    color: #cf222e;
+}
+
+.diff-unchanged {
+    background: var(--bg-card);
+    color: var(--text-secondary);
+}
+
+@media (max-width: 768px) {
+    .diff-inputs {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,79 @@
+.json-layout {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    gap: var(--space-md);
+    min-height: 400px;
+}
+
+.json-pane {
+    display: flex;
+    flex-direction: column;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    overflow: hidden;
+}
+
+.json-pane-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: var(--space-sm) var(--space-md);
+    background: var(--bg-primary);
+    border-bottom: 1px solid var(--border);
+    font-size: var(--font-sm);
+    font-weight: 600;
+    color: var(--text-secondary);
+}
+
+.json-editor {
+    flex: 1;
+    padding: var(--space-md);
+    border: none;
+    resize: none;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.85rem;
+    line-height: 1.6;
+    color: var(--text-primary);
+    outline: none;
+    background: var(--bg-card);
+}
+
+.json-output {
+    background: var(--bg-primary);
+}
+
+.json-actions-col {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: var(--space-sm);
+}
+
+.json-status {
+    margin-top: var(--space-md);
+    padding: var(--space-sm) var(--space-md);
+    border-radius: var(--radius-sm);
+    font-size: var(--font-sm);
+}
+
+.json-status-ok {
+    background: #D4EDDA;
+    color: #155724;
+}
+
+.json-status-error {
+    background: #F8D7DA;
+    color: #721C24;
+}
+
+@media (max-width: 768px) {
+    .json-layout {
+        grid-template-columns: 1fr;
+        min-height: auto;
+    }
+
+    .json-actions-col {
+        flex-direction: row;
+        justify-content: center;
+    }
+}

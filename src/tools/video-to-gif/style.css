@@ -1,0 +1,31 @@
+.gif-status {
+    padding: var(--space-sm) var(--space-md);
+    border-radius: var(--radius-sm);
+    font-size: var(--font-sm);
+    margin-bottom: var(--space-lg);
+}
+
+.gif-status-loading {
+    background: #FFF3CD;
+    color: #856404;
+}
+
+.gif-status-done {
+    background: #D4EDDA;
+    color: #155724;
+}
+
+.gif-status-error {
+    background: #F8D7DA;
+    color: #721C24;
+}
+
+.gif-result {
+    text-align: center;
+}
+
+.gif-preview-img {
+    max-width: 100%;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+}

@@ -1,0 +1,45 @@
+.vt-player {
+    margin-bottom: var(--space-lg);
+}
+
+.vt-preview {
+    width: 100%;
+    max-height: 400px;
+    border-radius: var(--radius-md);
+    background: #000;
+}
+
+.vt-duration {
+    font-size: var(--font-sm);
+    color: var(--text-secondary);
+    margin-top: var(--space-xs);
+}
+
+.vt-status {
+    padding: var(--space-sm) var(--space-md);
+    border-radius: var(--radius-sm);
+    font-size: var(--font-sm);
+    margin-bottom: var(--space-md);
+}
+
+.vt-status-loading {
+    background: #FFF3CD;
+    color: #856404;
+}
+
+.vt-status-done {
+    background: #D4EDDA;
+    color: #155724;
+}
+
+.vt-status-error {
+    background: #F8D7DA;
+    color: #721C24;
+}
+
+.vt-result-box {
+    padding: var(--space-md);
+    background: var(--bg-primary);
+    border-radius: var(--radius-md);
+    margin-top: var(--space-md);
+}

@@ -1,0 +1,98 @@
+.csv-layout { display: flex; flex-direction: column; gap: var(--space-md); }
+
+.csv-input-tabs {
+    display: flex;
+    gap: var(--space-xs);
+    border-bottom: 1px solid var(--border);
+    padding-bottom: var(--space-sm);
+    margin-bottom: var(--space-xs);
+}
+
+.csv-tab {
+    padding: var(--space-sm) var(--space-md);
+    border: none;
+    background: none;
+    color: var(--text-secondary);
+    font-size: var(--font-sm);
+    font-weight: 500;
+    cursor: pointer;
+    border-radius: var(--radius-sm);
+    transition: background var(--transition-fast), color var(--transition-fast);
+}
+.csv-tab:hover { background: var(--bg-primary); color: var(--text-primary); }
+.csv-tab-active { background: var(--accent) !important; color: #fff !important; }
+
+.csv-options {
+    display: flex;
+    align-items: center;
+    gap: var(--space-lg);
+    flex-wrap: wrap;
+    padding: var(--space-sm) 0;
+}
+
+.csv-check {
+    display: flex;
+    align-items: center;
+    gap: var(--space-xs);
+    font-size: var(--font-sm);
+    color: var(--text-secondary);
+    cursor: pointer;
+    user-select: none;
+}
+
+.csv-paste-area {
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.85rem;
+    resize: vertical;
+}
+
+.csv-stats {
+    display: flex;
+    gap: var(--space-md);
+    padding: var(--space-sm) var(--space-md);
+    background: var(--bg-primary);
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--border);
+}
+
+.csv-stat {
+    font-size: var(--font-sm);
+    color: var(--text-secondary);
+}
+
+.csv-table-wrap {
+    overflow: auto;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    max-height: 500px;
+}
+
+.csv-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: var(--font-sm);
+    white-space: nowrap;
+}
+
+.csv-table th {
+    position: sticky;
+    top: 0;
+    background: var(--bg-primary);
+    padding: var(--space-sm) var(--space-md);
+    border-bottom: 2px solid var(--border);
+    border-right: 1px solid var(--border);
+    font-weight: 600;
+    color: var(--text-secondary);
+    text-align: left;
+    z-index: 1;
+}
+
+.csv-table td {
+    padding: var(--space-xs) var(--space-md);
+    border-bottom: 1px solid var(--border);
+    border-right: 1px solid var(--border);
+    color: var(--text-primary);
+}
+
+.csv-table tr:nth-child(even) td { background: var(--bg-primary); }
+.csv-table tr:hover td { background: var(--bg-card-hover); }

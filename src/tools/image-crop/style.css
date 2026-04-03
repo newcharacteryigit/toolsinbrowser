@@ -1,0 +1,16 @@
+.crop-canvas-wrapper {
+    max-height: 500px;
+    overflow: hidden;
+    border-radius: var(--radius-md);
+    margin-bottom: var(--space-lg);
+    background: repeating-conic-gradient(#e8e8e8 0% 25%, #ffffff 0% 50%) 50% / 20px 20px;
+}
+
+.crop-canvas-wrapper img {
+    display: block;
+    max-width: 100%;
+}
+
+.crop-controls {
+    margin-bottom: var(--space-lg);
+}

@@ -1,0 +1,28 @@
+.audio-status {
+    padding: var(--space-sm) var(--space-md);
+    border-radius: var(--radius-sm);
+    font-size: var(--font-sm);
+    margin-bottom: var(--space-lg);
+}
+
+.audio-status-loading {
+    background: #FFF3CD;
+    color: #856404;
+}
+
+.audio-status-done {
+    background: #D4EDDA;
+    color: #155724;
+}
+
+.audio-status-error {
+    background: #F8D7DA;
+    color: #721C24;
+}
+
+.audio-player-area {
+    padding: var(--space-md);
+    background: var(--bg-primary);
+    border-radius: var(--radius-md);
+    margin-bottom: var(--space-lg);
+}

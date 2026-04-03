@@ -1,0 +1,82 @@
+.pdf-instructions {
+    color: var(--text-secondary);
+    font-size: var(--font-sm);
+    margin-bottom: var(--space-md);
+}
+
+.pdf-pages-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-xs);
+    margin-bottom: var(--space-lg);
+}
+
+.pdf-page-item {
+    display: flex;
+    align-items: center;
+    gap: var(--space-md);
+    padding: var(--space-sm) var(--space-md);
+    background: var(--bg-primary);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    cursor: grab;
+    transition: all var(--transition-fast);
+    user-select: none;
+}
+
+.pdf-page-item:hover {
+    border-color: var(--border-hover);
+    box-shadow: var(--shadow-sm);
+}
+
+.pdf-page-item.pdf-dragging {
+    opacity: 0.4;
+}
+
+.pdf-page-item.pdf-drag-over {
+    border-color: var(--accent);
+    background: rgba(0, 113, 227, 0.04);
+}
+
+.pdf-page-grip {
+    color: var(--text-tertiary);
+    cursor: grab;
+}
+
+.pdf-page-label {
+    font-weight: 500;
+    flex: 1;
+}
+
+.pdf-page-dims {
+    font-size: var(--font-sm);
+    color: var(--text-tertiary);
+}
+
+.pdf-page-delete {
+    background: none;
+    border: none;
+    color: var(--text-tertiary);
+    font-size: 1rem;
+    cursor: pointer;
+    padding: 4px 8px;
+    border-radius: 4px;
+    transition: all var(--transition-fast);
+}
+
+.pdf-page-delete:hover {
+    background: var(--danger);
+    color: #fff;
+}
+
+.pdf-status {
+    padding: var(--space-sm) var(--space-md);
+    border-radius: var(--radius-sm);
+    font-size: var(--font-sm);
+    margin-bottom: var(--space-lg);
+}
+
+.pdf-status-error {
+    background: #F8D7DA;
+    color: #721C24;
+}
